@@ -1,0 +1,24 @@
+# ret2libc1 shell 指针/字符串与偏移
+2026-12-10T09:13:32+08:00
+
+## 段
+  [15] .rodata           PROGBITS        08048718 000718 000028 00   A  0   0  4
+  [24] .data             PROGBITS        0804a034 001034 00000c 00  WA  0   0  4
+  [25] .bss              NOBITS          0804a040 001040 0000a4 00  WA  0   0 32
+
+## .data 中的 shell 指针
+
+original/ret2libc1:     file format elf32-i386
+
+Contents of section .data:
+ 804a034 00000000 00000000 20870408           ........ ...    
+
+## .rodata 中的 /bin/sh
+
+original/ret2libc1:     file format elf32-i386
+
+Contents of section .rodata:
+ 8048718 03000000 01000200 2f62696e 2f736800  ......../bin/sh.
+ 8048728 25640073 68656c6c 213f0052 4554324c  %d.shell!?.RET2L
+ 8048738 49424320 3e5f3c00                    IBC >_<.        
+

@@ -1,0 +1,31 @@
+Breakpoint 1 at 0x8048683: file ret2libc1.c, line 29.
+Breakpoint 2 at 0x8048689: file ret2libc1.c, line 30.
+warning: opening /proc/self/mem file failed: Permission denied (13)
+warning: opening /proc/PID/mem file for lwp 5424.5424 failed: Permission denied (13)
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.ubuntu.com>
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+RET2LIBC >_<
+
+Breakpoint 1, main () at ret2libc1.c:29
+warning: 29	ret2libc1.c: No such file or directory
+
+=== after gets (0x8048683) ===
+eip=0x8048683 ebp=0xffffc4f8 esp=0xffffc470 eax(buf)=0xffffffffffffc48c
+ebp-buf = 108 (0x6c)
+0xffffc48c:	0x41414141	0x41414141	0x41414141	0x41414141
+
+Breakpoint 2, 0x08048689 in main () at ret2libc1.c:30
+30	in ret2libc1.c
+
+=== at main ret (0x8048689) ===
+eip=0x8048689 ebp=0x42424242 esp=0xffffc4fc
+[esp]:
+0xffffc4fc:	0x43434343
+stack around old ebp:
+0xffffc4f4:	0x41414141	0x42424242	0x43434343	0x00000000
+0xffffc504:	0xffffc5b4	0xffffc5bc
