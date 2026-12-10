@@ -1,0 +1,13 @@
+2015-XDCTF-pwn200 teaching source
+=================================
+URL:
+https://raw.githubusercontent.com/ctf-wiki/ctf-challenges/master/pwn/linux/user-mode/stackoverflow/ret2dlresolve/2015-xdctf-pwn200/main.c
+
+Repository:
+https://github.com/ctf-wiki/ctf-challenges
+
+Downloaded:
+2026-12-10
+
+SHA-256:
+7c5ae6c7f8764e763fdaa78bee0cf3d7cbe6a23a75a1c291c038429327653ae1

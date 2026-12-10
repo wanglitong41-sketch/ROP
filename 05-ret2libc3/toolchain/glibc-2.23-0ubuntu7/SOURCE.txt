@@ -1,0 +1,29 @@
+glibc 2.23 toolchain for ret2libc3
+=================================
+
+Source URL:
+https://launchpad.net/ubuntu/+archive/primary/+files/libc6_2.23-0ubuntu7_i386.deb
+
+Package:
+  libc6_2.23-0ubuntu7_i386.deb
+  Version: 2.23-0ubuntu7
+  Architecture: i386
+  SHA-256: 230b0613dd11f8d82fc03c26a36e0ffce399dff2fb3441fb862ef2186a7053d5
+  Downloaded: 2026-12-10
+
+Extraction:
+  dpkg-deb -x libc6_2.23-0ubuntu7_i386.deb /tmp/libc223pkg
+
+Key files:
+  ld-2.23.so       from lib/i386-linux-gnu/ld-2.23.so
+  libc-2.23.so     from lib/i386-linux-gnu/libc-2.23.so
+  libc.so.6        symlink -> libc-2.23.so
+
+Verification:
+  libc-2.23.so SHA-256 == original/libc.so SHA-256
+  e57fa6bf382a5c8d20895a434317f3f6767e7f5b6485bc47970bd9a1cc5d471d
+  Build ID: 98dbab7251efb26c84318aa5563fb4592f29cdb9
+
+Purpose:
+  Run the unmodified ret2libc3 binary with the exact glibc 2.23
+  (the system loader 2.39 cannot load this old libc).
